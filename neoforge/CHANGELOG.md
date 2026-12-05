@@ -1,5 +1,26 @@
 # Changelog
 
+## 3.1.0
+
+### Summary
+
+Specific Pokémon alerts can now target a regional form or an aspect, not only a whole species.
+
+### Fixed
+
+- Fixed `/csar config pokemon add` and `/csar config pokemon remove` rejecting namespaced IDs like `cobblemon:ditto`
+
+### Added
+
+- Added form and aspect keys for specific Pokémon alerts, for example `cobblemon:vulpix[alolan]`, `cobblemon:meowth[galarian]` or `cobblemon:vulpix[alolan,shiny]`
+- Added support for these keys in `pokemon.json`, in the admin config screen, in the player config screen and in `/csar config pokemon add`
+
+### Notes
+
+- A key without brackets still matches every form of the species, so existing configs keep working
+- When several keys match the same Pokémon, the most specific one is used
+- Tokens can be a regional form (`alolan`, `galarian`, `hisuian`, `paldean`, or `alola`, `galar`, `hisui`, `paldea`), a form or aspect name, `shiny`, `alpha`, `radiant`, `male` or `female`
+
 ## 3.0.0
 
 ### Summary
